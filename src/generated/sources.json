@@ -185,7 +185,7 @@
   {
    "id": "orbit",
    "title": "Tracked objects",
-   "summary": "20193 objects (16928 payloads, 0 rocket bodies, 2679 debris, 586 unknown)\nfrom CelesTrak general perturbations data (groups: active, stations, analyst, cosmos-1408-debris, fengyun-1c-debris, iridium-33-debris, cosmos-2251-debris) joined with the CelesTrak SATCAT\nfor object type, owner and launch date. Snapshot 2026-11-30, sha256 1dae53536bae171f.\nLicense: CelesTrak data are provided free for public use (https://celestrak.org/NORAD/documentation/gp-data-formats.php).\nPositions are propagated in the browser with SGP4 (satellite.js) from this snapshot; they drift from truth by\nkilometres per day "
+   "summary": "20197 objects (16932 payloads, 1 rocket bodies, 2681 debris, 583 unknown)\nfrom CelesTrak general perturbations data (groups: active, stations, analyst, cosmos-1408-debris, fengyun-1c-debris, iridium-33-debris, cosmos-2251-debris) joined with the CelesTrak SATCAT\nfor object type, owner and launch date. Snapshot 2026-12-07, sha256 19746d654c2febb3.\nLicense: CelesTrak data are provided free for public use (https://celestrak.org/NORAD/documentation/gp-data-formats.php).\nPositions are propagated in the browser with SGP4 (satellite.js) from this snapshot; they drift from truth by\nkilometres per day "
   },
   {
    "id": "paleo",
@@ -195,7 +195,7 @@
   {
    "id": "quakes",
    "title": "Earthquakes, magnitude 6 and above",
-   "summary": "4013 events from 2000-01-01 to 2026-12-06 from the USGS Earthquake Hazards Program FDSN event service\n(https://earthquake.usgs.gov/fdsnws/event/1/), retrieved 2026-12-06T14:57:48.086Z, sha256 5d7f51fac39f5dbd.\nUSGS data are in the public domain. Largest: 9.1 2004 Great Sumatra-Andaman Islands Earthquake; 9.1 2011 Great Tohoku Earthquake, Japan; 8.8 2010 Maule, Chile Earthquake.\nColumns: unixSeconds, lat, lon, depthKm, mag, place, id. Cumulative records, not a hazard forecast."
+   "summary": "4013 events from 2000-01-01 to 2026-12-07 from the USGS Earthquake Hazards Program FDSN event service\n(https://earthquake.usgs.gov/fdsnws/event/1/), retrieved 2026-12-07T18:00:11.972Z, sha256 c38bc80c1ed3d491.\nUSGS data are in the public domain. Largest: 9.1 2004 Great Sumatra-Andaman Islands Earthquake; 9.1 2011 Great Tohoku Earthquake, Japan; 8.8 2010 Maule, Chile Earthquake.\nColumns: unixSeconds, lat, lon, depthKm, mag, place, id. Cumulative records, not a hazard forecast."
   },
   {
    "id": "solar",

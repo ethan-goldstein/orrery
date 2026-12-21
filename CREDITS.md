@@ -37,9 +37,9 @@ field; trails are accelerated for legibility.
 
 ### Tracked objects
 
-20197 objects (16932 payloads, 1 rocket bodies, 2681 debris, 583 unknown)
+20220 objects (16950 payloads, 2 rocket bodies, 2682 debris, 586 unknown)
 from CelesTrak general perturbations data (groups: active, stations, analyst, cosmos-1408-debris, fengyun-1c-debris, iridium-33-debris, cosmos-2251-debris) joined with the CelesTrak SATCAT
-for object type, owner and launch date. Snapshot 2026-12-07, sha256 19746d654c2febb3.
+for object type, owner and launch date. Snapshot 2026-12-21, sha256 4d6b6288a76f30dd.
 License: CelesTrak data are provided free for public use (https://celestrak.org/NORAD/documentation/gp-data-formats.php).
 Positions are propagated in the browser with SGP4 (satellite.js) from this snapshot; they drift from truth by
 kilometres per day and are not a conjunction or tracking product.
@@ -53,8 +53,8 @@ elevation_m = value / 255 * 20000 - 12000 (about 78 m per step). Total 2.7 MB.
 
 ### Earthquakes, magnitude 6 and above
 
-4013 events from 2000-01-01 to 2026-12-20 from the USGS Earthquake Hazards Program FDSN event service
-(https://earthquake.usgs.gov/fdsnws/event/1/), retrieved 2026-12-20T11:26:55.351Z, sha256 150cb71f604a0e6d.
+4012 events from 2000-01-01 to 2026-12-21 from the USGS Earthquake Hazards Program FDSN event service
+(https://earthquake.usgs.gov/fdsnws/event/1/), retrieved 2026-12-21T13:55:16.009Z, sha256 717ebb6d6fe3152e.
 USGS data are in the public domain. Largest: 9.1 2004 Great Sumatra-Andaman Islands Earthquake; 9.1 2011 Great Tohoku Earthquake, Japan; 8.8 2010 Maule, Chile Earthquake.
 Columns: unixSeconds, lat, lon, depthKm, mag, place, id. Cumulative records, not a hazard forecast.
 
